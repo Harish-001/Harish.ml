@@ -75,6 +75,11 @@ const labData = {
 };
 const labTitle = document.getElementById('lab-title');
 const labCopy = document.getElementById('lab-copy');
+document.querySelectorAll('.design-image img').forEach((image) => {
+  const markBroken = () => image.closest('.design-image').classList.add('is-broken');
+  image.addEventListener('error', markBroken);
+  if (image.complete && image.naturalWidth === 0) markBroken();
+});
 document.querySelectorAll('[data-part]').forEach((item) => {
   item.addEventListener('mouseenter', () => activateLab(item.dataset.part));
   item.addEventListener('focus', () => activateLab(item.dataset.part));
