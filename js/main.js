@@ -270,7 +270,7 @@
       cat: "01 Brand Identity · 02 Logo Design",
       desc: "Complete brand identity for BeanCraft — logo, colour system and brand board built around a warm, premium coffee-house character with clean typography and a confident visual hierarchy.",
       tags: ["Brand Identity", "Logo Design", "Brand Board"],
-      img: "assets/beancraft-brand-board.webp",
+      img: "assets/beancraft-logo-4x3.svg",
       alt: "BeanCraft brand identity board",
       fallback: "BEANCRAFT"
     },

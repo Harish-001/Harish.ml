@@ -684,3 +684,4 @@ body.modal-open{overflow:hidden}
 .work-media--gowan::before{border-color:rgba(62,110,52,.35)}
 .work-media--gowan img{object-fit:contain;padding:38px 30px;filter:drop-shadow(0 16px 24px rgba(35,70,35,.28))}
 .work-card:hover .work-media--bean img,.work-card:hover .work-media--gowan img{transform:scale(1.04)}
+.work-media--bean img{object-fit:cover;padding:0;filter:none}
