@@ -1,43 +1,684 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090b">
-  <meta name="description" content="The personal portfolio of Katreddi Harish, an aerospace engineering undergraduate and creative designer working across aerospace design, rocket propulsion, graphic design and visual communication.">
-  <meta property="og:title" content="HAVREN® — Katreddi Harish">
-  <meta property="og:description" content="Aerospace engineering precision + creative design excellence.">
-  <meta property="og:type" content="website">
-  <title>HAVREN® — Katreddi Harish | Aerospace Engineer &amp; Creative Designer</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2309090b'/%3E%3Cpath d='M12 49 28 14h8l16 35h-9l-4-9H25l-4 9Zm16-16h8l-4-11Z' fill='%23f1edeb'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=visible-layout-1">
-  <link rel="stylesheet" href="css/AeroCraftCursor.css?v=6941631">
-  <link rel="stylesheet" href="css/AeroThrusterEffect.css?v=6941631">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katreddi Harish — Aerospace Engineer × Graphic Designer</title>
+<meta name="description" content="Katreddi Harish — B.Tech Aerospace Engineering student at HITS, Chennai and graphic designer. Engineering the future. Designing the vision. Rocket nozzle mechanisms, CAD/CAE, brand identity, logo and social media design.">
+<meta name="author" content="Katreddi Harish">
+<meta name="theme-color" content="#080808">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Katreddi Harish — Engineering the Future. Designing the Vision.">
+<meta property="og:description" content="Aerospace engineer and graphic designer. Variable-area rocket nozzle mechanisms, CAD/CAE simulation, brand identity and visual design.">
+<meta property="og:image" content="assets/beancraft-brand-board.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Katreddi Harish — Aerospace × Design">
+<meta name="twitter:description" content="Engineering the future. Designing the vision.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Cpath d='M18 12v40M18 32l20-20M22 36l18 16' stroke='%23ffffff' stroke-width='5' fill='none'/%3E%3Ccircle cx='48' cy='48' r='4' fill='%236E1020'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Katreddi Harish",
+  "jobTitle": "Aerospace Engineering Student and Graphic Designer",
+  "email": "mailto:katreddiharish@gmail.com",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Hindustan Institute of Technology and Science, Chennai"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/harish-katreddi-729901394",
+    "https://www.instagram.com/Harishk_10",
+    "https://github.com/Harish-001"
+  ],
+  "knowsAbout": ["Aerospace Engineering", "Rocket Propulsion", "CAD Modelling", "CFD", "Graphic Design", "Brand Identity", "Logo Design", "Typography"]
+}
+</script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="site-status" aria-label="Current practice areas"><span>HAVREN®</span><i></i><span>AEROSPACE ENGINEERING</span><i></i><span>CREATIVE DESIGN</span><i></i><span>INDIA / 2026</span></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="HAVREN home">HAVREN<sup>®</sup></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b>MENU</b></button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="#about">About</a><a href="#aerospace">Aerospace</a><a href="#design">Design</a><a href="#lab">Lab</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#resume">Resume</a><a class="nav-cta" href="#contact">Contact <span>↗</span></a></nav>
+
+<!-- ===== LOADER ===== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <p class="loader-mark">HAVREN<sup>®</sup></p>
+    <div class="loader-line"><span id="loaderBar"></span></div>
+    <p class="loader-meta"><span>KATREDDI HARISH</span><span id="loaderPct">00</span></p>
+  </div>
+</div>
+
+<!-- Custom cursor (desktop, pointer:fine only) -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor-ring"></span>
+  <span class="cursor-cross cursor-cross--h"></span>
+  <span class="cursor-cross cursor-cross--v"></span>
+  <span class="cursor-dot"></span>
+</div>
+<canvas class="cursor-trail" id="cursorTrail" aria-hidden="true"></canvas>
+
+<a class="skip-link" href="#about">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#home" aria-label="Katreddi Harish — home">
+    <span class="nav-logo-mark">KH</span>
+    <span class="nav-logo-text">HAVREN<sup>®</sup><small>KATREDDI HARISH</small></span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#about" data-nav="about">About</a>
+    <a href="#aerospace" data-nav="aerospace">Aerospace</a>
+    <a href="#design" data-nav="design">Design</a>
+    <a href="#experience" data-nav="experience">Experience</a>
+    <a href="#skills" data-nav="skills">Skills</a>
+    <a href="#resume" data-nav="resume">Resume</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="hero-orbit" aria-hidden="true">
+    <svg viewBox="0 0 600 600" fill="none">
+      <circle cx="300" cy="300" r="290" stroke="rgba(255,255,255,.07)"/>
+      <circle cx="300" cy="300" r="210" stroke="rgba(255,255,255,.05)" stroke-dasharray="2 6"/>
+      <ellipse cx="300" cy="300" rx="290" ry="110" stroke="rgba(110,16,32,.55)" transform="rotate(-18 300 300)"/>
+      <circle cx="548" cy="196" r="3.5" fill="#c9c9c9"/>
+    </svg>
+  </div>
+
+  <div class="hero-top reveal">
+    <p class="mono-label"><span class="dot"></span> Portfolio — Aerospace × Design</p>
+    <p class="mono-label hero-top-right">Chennai, India · Est. MMXXIV</p>
+  </div>
+
+  <h1 class="hero-name" aria-label="Katreddi Harish">
+    <span class="hero-line reveal"><span>KATREDDI</span></span>
+    <span class="hero-line hero-line--outline reveal"><span>HARISH</span><em class="hero-serif">engineer<br>&amp; designer</em></span>
+  </h1>
+
+  <div class="hero-tagline reveal">
+    <p>ENGINEERING THE FUTURE.<br><span>DESIGNING THE <i>vision.</i></span></p>
+    <p class="hero-intro">Two disciplines, one standard of precision. I design mechanisms for reusable launch vehicles — and the visual identities that make ideas impossible to ignore.</p>
+  </div>
+
+  <!-- Gateways -->
+  <div class="gateways">
+    <a class="gateway gateway--aero reveal" href="#aerospace" aria-label="Enter Aerospace Engineering section">
+      <div class="gateway-art" aria-hidden="true">
+        <svg viewBox="0 0 520 300" fill="none" class="gateway-svg">
+          <!-- rocket / nozzle wireframe -->
+          <g stroke="currentColor" stroke-width="1">
+            <path d="M260 18 C 292 62, 306 108, 306 158 L306 196 L214 196 L214 158 C214 108, 228 62, 260 18 Z"/>
+            <path d="M214 158 L168 232 L214 214 M306 158 L352 232 L306 214"/>
+            <path d="M232 196 L244 238 L276 238 L288 196"/>
+            <path d="M244 238 C250 258, 270 258, 276 238"/>
+            <circle cx="260" cy="112" r="17"/>
+            <circle cx="260" cy="112" r="26" stroke-dasharray="3 5"/>
+            <path d="M120 60 H196 M120 60 v14 M324 60 H400 M400 60 v14" stroke-dasharray="4 4"/>
+            <path d="M260 18 V286" stroke-dasharray="2 7" opacity=".5"/>
+            <path d="M96 262 H424" stroke-dasharray="2 7" opacity=".5"/>
+          </g>
+          <g fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2">
+            <text x="104" y="50">FIG.01 — VEHICLE</text>
+            <text x="330" y="262">NOZZLE ↑</text>
+          </g>
+        </svg>
+      </div>
+      <div class="gateway-body">
+        <p class="mono-label">Gateway 01</p>
+        <h2>Aerospace<br>Engineering</h2>
+        <p>Propulsion · Mechanisms · CAD / CAE · CFD</p>
+        <span class="gateway-enter">Enter domain <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+
+    <a class="gateway gateway--design reveal" href="#design" aria-label="Enter Graphic Design section">
+      <div class="gateway-art gateway-art--type" aria-hidden="true">
+        <span class="type-aa">Aa</span>
+        <span class="type-word type-word--1">BRAND</span>
+        <span class="type-word type-word--2"><i>identity</i></span>
+        <span class="type-word type-word--3">POSTER — 01</span>
+        <span class="type-rule"></span>
+        <span class="type-swatch type-swatch--1"></span>
+        <span class="type-swatch type-swatch--2"></span>
+        <span class="type-swatch type-swatch--3"></span>
+      </div>
+      <div class="gateway-body">
+        <p class="mono-label">Gateway 02</p>
+        <h2>Graphic<br>Design</h2>
+        <p>Branding · Typography · Posters · Social Media</p>
+        <span class="gateway-enter">Enter domain <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+  </div>
+
+  <div class="hero-scroll reveal" aria-hidden="true">
+    <span>Scroll</span><span class="hero-scroll-line"></span><span>01 / 08</span>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Aerospace Engineering</span><i>✦</i><span>Brand Identity</span><i>✦</i><span>Rocket Propulsion</span><i>✦</i><span>Typography</span><i>✦</i><span>CAD / CAE</span><i>✦</i><span>Visual Communication</span><i>✦</i>
+    <span>Aerospace Engineering</span><i>✦</i><span>Brand Identity</span><i>✦</i><span>Rocket Propulsion</span><i>✦</i><span>Typography</span><i>✦</i><span>CAD / CAE</span><i>✦</i><span>Visual Communication</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <header class="section-head reveal">
+    <p class="mono-label"><span class="sec-index">01</span> About</p>
+    <h2>Precision of an engineer.<br><i>Instinct of a designer.</i></h2>
   </header>
-  <main>
-    <section class="hero section-shell" id="home"><div class="hero-grid-lines" aria-hidden="true"></div><div class="hero-meta"><span>PERSONAL PORTFOLIO / 01</span><span>HINDUSTAN INSTITUTE OF TECHNOLOGY &amp; SCIENCE</span></div><div class="hero-main"><p class="kicker">KATREDDI HARISH <em>—</em> AEROSPACE × DESIGN</p><h1>KATREDDI<br><span>HARISH</span></h1><div class="hero-rule"><span></span><small>PRECISION / IMAGINATION / PURPOSE</small></div><p class="hero-identity">AEROSPACE ENGINEER <b>&amp;</b> CREATIVE DESIGNER</p><p class="hero-tagline">ENGINEERING THE FUTURE.<br><i>DESIGNING THE VISION.</i></p><div class="hero-lower"><div><p class="hero-copy">I design for the skies and create for the world. Building a practice between propulsion, geometry, identity and visual communication.</p><div class="hero-actions"><a class="button button-fill" href="#design" data-cursor="project">View my work <span>↗</span></a><a class="button" href="#contact">Contact me <span>↗</span></a></div></div><div class="hero-aside"><span class="status-dot"></span><span>BASED IN INDIA</span><br><small>B.TECH AEROSPACE ENGINEERING<br>EXPECTED GRADUATION / 2028</small></div></div></div><div class="hero-graphic" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="aircraft-mark">△</div><div class="axis axis-x"></div><div class="axis axis-y"></div><span class="graphic-note note-a">HVR / 001</span><span class="graphic-note note-b">VECTOR / 03</span></div><a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><b>↓</b></a></section>
-    <section class="section-shell section-intro" id="about"><div class="section-label"><span>01 / ABOUT</span><span>THE SPACE BETWEEN</span></div><div class="intro-grid"><h2>Two disciplines.<br><em>One mindset.</em></h2><div class="intro-copy"><p>I’m Katreddi Harish, a B.Tech Aerospace Engineering undergraduate at Hindustan Institute of Technology and Science, expected to graduate in 2028.</p><p>My interests move between rocket propulsion, aerospace design, CAD and visual identity. Engineering gives me structure; design gives those structures a voice.</p></div></div><div class="discipline-grid"><article class="discipline discipline-engineering"><div class="discipline-top"><span>01</span><span>TECHNICAL PRACTICE</span></div><div class="discipline-figure nozzle-mini" aria-hidden="true"><span></span><i></i><b></b></div><h3>Aerospace<br><em>engineering</em></h3><p>Aircraft and spacecraft · Rocket propulsion · Nozzle design · Aerodynamics · CFD · Structural analysis · CAD modelling · Engineering research</p><a href="#aerospace" data-cursor="aerospace">Explore aerospace <span>↗</span></a></article><article class="discipline discipline-design"><div class="discipline-top"><span>02</span><span>CREATIVE PRACTICE</span></div><div class="discipline-figure design-mini" aria-hidden="true"><span>H</span><i></i><b></b></div><h3>Creative<br><em>design</em></h3><p>Brand identity · Logo design · Typography · Poster design · Digital artwork · Social media creatives · Marketing communication</p><a href="#design" data-cursor="design">Explore design <span>↗</span></a></article></div></section>
-    <section class="section-shell section-dark" id="aerospace"><div class="section-label"><span>02 / AEROSPACE PORTFOLIO</span><span>TECHNICAL WORK / CLEARLY LABELLED</span></div><div class="section-heading"><div><p class="kicker">PROPULSION / CAD / ANALYSIS</p><h2>Built for the<br><em>next orbit.</em></h2></div><p>Technical studies and project work grounded in propulsion, geometry and engineering problem-solving. Explanatory illustrations are labelled where they are not source CAD or simulation imagery.</p></div><article class="feature-project" data-cursor="aerospace"><div class="feature-visual"><div class="drawing-label label-top">VARIABLE AREA / ACTUATION STUDY</div><svg viewBox="0 0 720 420" role="img" aria-label="Educational schematic of a convergent-divergent rocket nozzle and variable area actuation mechanism"><defs><linearGradient id="metal" x1="0" x2="1"><stop stop-color="#6c777b"/><stop offset=".48" stop-color="#e4e0dc"/><stop offset="1" stop-color="#69757b"/></linearGradient></defs><path class="drawing-fill" d="M46 92h168c46 0 55 82 116 118 61-36 70-118 116-118h228v236H446c-46 0-55-82-116-118-61 36-70 118-116 118H46Z"/><path class="drawing-line" d="M46 92h168c46 0 55 82 116 118 61-36 70-118 116-118h228M46 328h168c46 0 55-82 116-118 61 36 70 118 116 118h228"/><path class="drawing-axis" d="M36 210h652M330 55v310M214 76v268M674 76v268"/><path class="drawing-dim" d="M214 55h116M330 55h344M214 42v25M330 42v25M674 42v25"/><g class="drawing-text"><text x="48" y="72">CHAMBER</text><text x="285" y="33">THROAT</text><text x="600" y="72">EXIT</text><text x="430" y="397">CONVERGENT–DIVERGENT / RAO-BELL STUDY</text></g><g class="actuation"><circle cx="330" cy="210" r="25"/><path d="M306 210h48M330 186v48M270 110l48 58M390 110l-48 58"/></g></svg><div class="drawing-label label-bottom">EDUCATIONAL ILLUSTRATION / NOT LIVE TELEMETRY</div></div><div class="feature-copy"><p class="kicker">FEATURED PROJECT / IN PROGRESS</p><h3>Variable area rocket nozzle actuation mechanism for reusable launch vehicles.</h3><p>Team project focused on the design, analysis and prototype development of a servo-actuated variable-area rocket-nozzle mechanism. Current work is being developed across concept definition, CAD, engineering analysis and actuator/control-system prototyping.</p><div class="status-list"><span><b>STATUS</b> IN PROGRESS</span><span><b>TOOLS</b> CATIA V5 · 3DEXPERIENCE · ANSYS · MATLAB · ARDUINO IDE</span><span><b>OUTPUTS</b> CAD RENDERS · ENGINEERING DRAWINGS · ANALYSIS · PROTOTYPE</span></div><a class="text-link" href="#contact" data-cursor="aerospace">Discuss the project <span>↗</span></a></div></article><div class="project-columns"><article class="project-card"><div class="card-top"><span>02 / ROCKET DESIGN</span><span>COMPLETED STUDY</span></div><div class="card-graphic card-graph"><span>50</span><small>kN</small><i></i></div><h3>Liquid rocket engine nozzle performance analysis</h3><p>Preliminary 50 kN sea-level LOX/RP-1 nozzle design and performance study completed during the MARS Exploration Rocket Design Internship. Expansion-ratio comparisons and a Rao-bell CAD representation are described from the existing portfolio record.</p><div class="tag-row"><span>NASA CEA</span><span>SOLIDWORKS</span><span>ANSYS</span></div></article><article class="project-card"><div class="card-top"><span>03 / AIRCRAFT DESIGN</span><span>PLACEHOLDER / FUTURE WORK</span></div><div class="card-graphic card-aircraft"><span>△</span><i></i></div><h3>Aircraft, CFD &amp; structural studies</h3><p>A dedicated space for future verified work across aircraft design, aerodynamic analysis, CFD simulations, satellite structures and structural analysis. No unverified project claims are presented here.</p><div class="tag-row"><span>CAD MODELLING</span><span>CFD</span><span>STRUCTURES</span></div></article></div></section>
-    <section class="section-shell" id="design"><div class="section-label"><span>03 / CREATIVE STUDIO</span><span>SELECTED WORK / PRACTICE</span></div><div class="section-heading"><div><p class="kicker">IDENTITY / TYPE / COMMUNICATION</p><h2>Make it<br><em>matter.</em></h2></div><p>Image-first creative work across identity, marketing communication and visual studies. Filter the archive by discipline.</p></div><div class="filter-bar" role="group" aria-label="Filter creative projects"><button class="filter-button is-active" type="button" data-filter="all">All work</button><button class="filter-button" type="button" data-filter="branding">Brand identity</button><button class="filter-button" type="button" data-filter="logo">Logo design</button><button class="filter-button" type="button" data-filter="print">Print &amp; poster</button><button class="filter-button" type="button" data-filter="digital">Digital</button></div><div class="design-grid"><article class="design-card design-large" data-category="branding" data-cursor="design" data-title="BeanCraft — Brand Identity" data-description="Brand identity exploration including logo development, typography, colour palette and brand presentation direction."><button class="design-image image-bean" type="button" aria-label="Open BeanCraft brand identity"><img src="assets/beancraft-brand-board.webp" alt="BeanCraft brand identity presentation board" loading="lazy"></button><div class="design-card-meta"><span>01 / BRAND IDENTITY</span><span>BEANCRAFT</span></div><h3>BeanCraft — Brand Identity</h3><p>Logo development, type and colour system.</p></article><article class="design-card" data-category="logo branding" data-cursor="design" data-title="Gowan Biotech — Logo" data-description="A logo asset from design and marketing-related work connected with Gowan Biotech."><button class="design-image image-gowan" type="button" aria-label="Open Gowan Biotech logo"><img src="assets/gowan-biotech-logo.png" alt="Gowan Biotech logo" loading="lazy"></button><div class="design-card-meta"><span>02 / LOGO DESIGN</span><span>GOWAN BIOTECH</span></div><h3>Gowan Biotech</h3><p>Branding support and visual assets.</p></article><article class="design-card" data-category="logo" data-cursor="design" data-title="AVIA — Brand Concept" data-description="Independent aerospace-brand identity concept and visual direction. This is a concept study, not a client engagement."><div class="design-image image-avia"><span>AVIA<small>↗</small></span></div><div class="design-card-meta"><span>03 / BRAND CONCEPT</span><span>AVIA</span></div><h3>AVIA Aerospace Technology</h3><p>Independent visual identity concept.</p></article><article class="design-card" data-category="print" data-cursor="design" data-title="NSS — Event Communication" data-description="Visual communication for NSS activities including posters, banners, invitations and certificates as Designing Team Head."><div class="design-image image-nss"><small>NATIONAL SERVICE SCHEME</small><strong>MAKE<br>AN<br><em>IMPACT.</em></strong></div><div class="design-card-meta"><span>04 / EVENT COMMUNICATION</span><span>NSS / HITS</span></div><h3>NSS — Event Communication</h3><p>Posters, banners, invitations and certificates.</p></article><article class="design-card" data-category="print" data-cursor="design" data-title="Business &amp; Product Cards" data-description="Print collateral explorations with attention to hierarchy, typography and practical presentation."><div class="design-image image-print"><div>DESIGN<br><em>WITH</em><br>INTENT.</div></div><div class="design-card-meta"><span>05 / PRINT COLLATERAL</span><span>BUSINESS DESIGN</span></div><h3>Business &amp; Product Cards</h3><p>Visiting-card and product-card layouts.</p></article><article class="design-card design-wide" data-category="digital" data-cursor="design" data-title="Design Exploration 001" data-description="A visual exploration in composition, form, typography and material contrast from the supplied design archive."><button class="design-image image-explore" type="button" aria-label="Open design exploration"><img src="assets/design-exploration-001.webp" alt="Abstract design exploration with typographic composition" loading="lazy"></button><div class="design-card-meta"><span>06 / DIGITAL ARTWORK</span><span>DESIGN EXPLORATION</span></div><h3>Design Exploration 001</h3><p>Composition, form and material contrast.</p></article></div><p class="section-note">Concept studies are labelled as concepts; client, internship and organisational work is described according to the supplied portfolio record.</p></section>
-    <section class="section-shell section-dark lab-section" id="lab"><div class="section-label"><span>04 / ENGINEERING LAB</span><span>VISUAL EXPLORATIONS / EDUCATIONAL</span></div><div class="section-heading"><div><p class="kicker">SELECT A COMPONENT</p><h2>Geometry<br><em>in motion.</em></h2></div><p>A lightweight interactive study of a convergent-divergent nozzle. Select a component to reveal its role; this is an educational illustration, not a physical simulation.</p></div><div class="lab-layout"><div class="lab-viewport"><svg viewBox="0 0 760 400" role="img" aria-label="Interactive educational rocket nozzle illustration"><path class="lab-nozzle-fill" d="M55 95h175c45 0 53 74 150 105 97-31 105-105 150-105h175v210H530c-45 0-53-74-150-105-97 31-105 105-150 105H55Z"/><path class="lab-nozzle-line" d="M55 95h175c45 0 53 74 150 105 97-31 105-105 150-105h175M55 305h175c45 0 53-74 150-105 97 31 105 105 150 105h175"/><path class="lab-centerline" d="M35 200h690"/><path class="lab-mark" d="M230 70v260M380 48v304M530 70v260"/><g class="lab-callout" data-part="chamber"><path d="M115 78V30h90"/><text x="35" y="23">01 / CHAMBER</text></g><g class="lab-callout" data-part="throat"><path d="M380 181V30h90"/><text x="388" y="23">02 / THROAT</text></g><g class="lab-callout" data-part="exit"><path d="M610 323v45h90"/><text x="615" y="388">03 / EXIT</text></g><circle class="lab-hotspot hotspot-chamber" data-part="chamber" cx="150" cy="200" r="10" tabindex="0" role="button" aria-label="Chamber component"/><circle class="lab-hotspot hotspot-throat" data-part="throat" cx="380" cy="200" r="10" tabindex="0" role="button" aria-label="Throat component"/><circle class="lab-hotspot hotspot-exit" data-part="exit" cx="610" cy="200" r="10" tabindex="0" role="button" aria-label="Exit component"/></svg><span class="lab-caption">CONVERGENT–DIVERGENT PROFILE / NOT A LIVE CFD MODEL</span></div><aside class="lab-info"><p class="kicker">COMPONENT READOUT</p><h3 id="lab-title">Select a component</h3><p id="lab-copy">Hover or focus the points in the drawing to inspect the educational annotation.</p><div class="lab-spec"><span>REFERENCE</span><b>NOZZLE PROFILE STUDY</b></div></aside></div></section>
-    <section class="section-shell" id="experience"><div class="section-label"><span>05 / EXPERIENCE</span><span>SELECTED PROFESSIONAL RECORD</span></div><div class="section-heading"><div><p class="kicker">WORK / LEADERSHIP / RESEARCH</p><h2>Learning<br><em>in motion.</em></h2></div><p>Professional exposure across aerospace research, rocket design and visual communication, based on the existing portfolio record.</p></div><div class="timeline"><article class="timeline-item"><div class="timeline-index">01</div><div class="timeline-date">DEC 2026 — PRESENT</div><div><h3>Research Intern</h3><p class="timeline-org">R4 Aerospace &amp; Defence Pvt. Ltd.</p><p>Remote, project-based research and development internship. Initial research project and technical responsibilities are being finalised.</p><small>REMOTE / R&amp;D</small></div></article><article class="timeline-item"><div class="timeline-index">02</div><div class="timeline-date">JUN 2026 — AUG 2026</div><div><h3>Rocket Design Intern</h3><p class="timeline-org">MARS Exploration Pvt. Ltd.</p><p>Completed a 12-week Rocket Design Internship Program covering rocket systems, propulsion fundamentals, nozzle design and engineering documentation.</p><small>NASA CEA / SOLIDWORKS / ANSYS</small></div></article><article class="timeline-item"><div class="timeline-index">03</div><div class="timeline-date">JUN 2025</div><div><h3>Web Designing Intern</h3><p class="timeline-org">Gowan Biotech</p><p>Designed front-end features for a mobile application and supported branding, logo design, visual assets and social-media content.</p><small>WEB DESIGN / BRANDING</small></div></article><article class="timeline-item"><div class="timeline-index">04</div><div class="timeline-date">LEADERSHIP</div><div><h3>Designing Team Head</h3><p class="timeline-org">NSS Cell — HITS</p><p>Supported visual communication for student initiatives and events through posters, banners, invitations and certificates.</p><small>DESIGN LEADERSHIP / EVENT COMMUNICATION</small></div></article></div></section>
-    <section class="section-shell section-dark" id="skills"><div class="section-label"><span>06 / SKILLS</span><span>TOOLS / AREAS OF INTEREST</span></div><div class="section-heading"><div><p class="kicker">CAPABILITY MAP</p><h2>Tools for<br><em>the work.</em></h2></div><p>Grouped by practice rather than arbitrary proficiency percentages. These are working tools and areas of interest, not a claim of equal mastery.</p></div><div class="skill-map"><div class="skill-group"><span class="skill-number">01</span><h3>Aerospace engineering</h3><div class="skill-list"><span>CATIA V5</span><span>3DEXPERIENCE</span><span>ANSYS Mechanical</span><span>ANSYS Fluent</span><span>MATLAB</span><span>AutoCAD</span><span>Fusion 360</span><span>Aerospace Design</span><span>CFD</span><span>Structural Analysis</span><span>Rocket Propulsion</span></div></div><div class="skill-group"><span class="skill-number">02</span><h3>Graphic design</h3><div class="skill-list"><span>Adobe Illustrator</span><span>CorelDRAW</span><span>Canva</span><span>Graphic Design</span><span>Brand Identity</span><span>Typography</span><span>Poster Design</span><span>Visual Communication</span><span>Digital Artwork</span></div></div></div></section>
-    <section class="section-shell resume-section" id="resume"><div class="section-label"><span>07 / RESUME</span><span>PROFESSIONAL RECORD</span></div><div class="resume-grid"><div><p class="kicker">EDUCATION / EXPERIENCE / ACTIVITIES</p><h2>A record of<br><em>the work.</em></h2><p class="resume-copy">Download the verified portfolio record as a PDF resume, covering education, experience, selected projects, skills and activities.</p><a class="button button-fill" href="assets/Harish-Katreddi-Resume.pdf" download="Katreddi-Harish-Resume.pdf">Download resume <span>↓</span></a></div><div class="record-list"><div><span>EDUCATION</span><b>B.Tech Aerospace Engineering</b><small>Hindustan Institute of Technology and Science · Expected 2028</small></div><div><span>PROFESSIONAL EXPERIENCE</span><b>Rocket design · web design · research</b><small>MARS Exploration · Gowan Biotech · R4 Aerospace &amp; Defence</small></div><div><span>PROFESSIONAL ACTIVITIES</span><b>NSS Cell · Nebula Astro Club</b><small>Designing Team Head · Editorial Wing participation</small></div><div><span>CERTIFICATIONS / WORKSHOPS</span><b>NASA Open Science 101 · FEMMAS 2026</b><small>Certificate and workshop records as listed in the supplied portfolio</small></div></div></div></section>
-    <section class="contact-section section-shell" id="contact"><div class="section-label"><span>08 / CONTACT</span><span>OPEN FOR THE NEXT CHAPTER</span></div><p class="kicker">HAVE AN IDEA WORTH BUILDING?</p><h2>Let’s create<br><em>something extraordinary.</em></h2><p class="contact-copy">For design projects, aerospace collaboration, research opportunities or a good conversation about what comes next.</p><div class="contact-grid"><div><a class="contact-email" href="mailto:katreddiharish@gmail.com?subject=Hello%20Harish%20%E2%80%94%20HAVREN%20portfolio&amp;body=Hi%20Harish%2C%0A%0A" data-cursor="project">katreddiharish@gmail.com <span>↗</span></a><p class="contact-location">INDIA / AVAILABLE FOR CONVERSATIONS</p></div><div class="social-list"><a href="https://linkedin.com/in/harish-katreddi-729901394" target="_blank" rel="noopener">LinkedIn <span>↗</span></a><a href="https://instagram.com/Harishk_10" target="_blank" rel="noopener">Instagram <span>↗</span></a><a href="https://github.com/Harish-001" target="_blank" rel="noopener">GitHub <span>↗</span></a></div></div></section>
-  </main>
-  <footer class="site-footer"><a class="brand" href="#home">HAVREN<sup>®</sup></a><span>© <span id="year"></span> KATREDDI HARISH</span><span>AEROSPACE ENGINEERING PRECISION + CREATIVE DESIGN EXCELLENCE</span><a href="#home">BACK TO TOP ↑</a></footer>
-  <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden><div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" type="button" aria-label="Close project preview" data-close-modal>×</button><p class="kicker">PROJECT PREVIEW</p><h2 id="modal-title"></h2><p id="modal-description"></p><span class="modal-note">Select the image again or press Escape to close.</span></div></div><div class="cursor-mode" aria-hidden="true">MODE / <span id="cursor-mode-label">FLIGHT</span></div>
-  <script type="module" src="js/main.js?v=6941631"></script>
+
+  <div class="about-grid">
+    <div class="about-portrait reveal" aria-hidden="true">
+      <div class="portrait-frame">
+        <span class="portrait-initials">KH</span>
+        <svg viewBox="0 0 300 380" fill="none" class="portrait-lines">
+          <circle cx="150" cy="150" r="104" stroke="rgba(255,255,255,.14)"/>
+          <circle cx="150" cy="150" r="140" stroke="rgba(255,255,255,.07)" stroke-dasharray="2 6"/>
+          <path d="M10 330 H290 M150 10 V370" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 7"/>
+          <path d="M118 268 L136 312 L164 312 L182 268" stroke="rgba(201,201,201,.5)"/>
+        </svg>
+        <p class="portrait-caption">HAVREN<sup>®</sup> — KATREDDI HARISH</p>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <p class="about-lead reveal">I am <strong>Katreddi Harish</strong> — a B.Tech Aerospace Engineering student at <strong>Hindustan Institute of Technology and Science, Chennai</strong> (expected 2028), and a graphic designer building brands with the same rigour I bring to engineering analysis.</p>
+      <p class="about-identity reveal">Aerospace Engineering Student <span>|</span> Graphic Designer <span>|</span> Creative Thinker</p>
+      <p class="reveal">My technical work centres on rocket propulsion, nozzle design, aerodynamics and CFD, aerospace structures and reusable launch vehicles — practical engineering, not theory alone. My creative work centres on brand identity, logo design, posters and social media systems: minimalist, modern, premium, with clean typography and strong visual hierarchy.</p>
+      <p class="reveal">The ambition is singular: to become a technically skilled aerospace engineer in the aviation, defence or space industry, while building a professional design practice with a strong portfolio and long-term client relationships. Engineering precision and creative thinking are not two careers — they are one way of working.</p>
+
+      <div class="about-facts reveal">
+        <div><span class="fact-num">2028</span><span class="fact-label">B.Tech Aerospace<br>Expected graduation</span></div>
+        <div><span class="fact-num">02</span><span class="fact-label">Professional domains<br>Engineering × Design</span></div>
+        <div><span class="fact-num">HITS</span><span class="fact-label">Hindustan Institute of<br>Technology &amp; Science</span></div>
+      </div>
+
+      <div class="about-interests reveal">
+        <div>
+          <h3>Technical interests</h3>
+          <ul>
+            <li>Aircraft &amp; spacecraft design</li>
+            <li>Rocket propulsion &amp; nozzle design</li>
+            <li>Aerodynamics &amp; CFD</li>
+            <li>Aerospace structures</li>
+            <li>Reusable launch vehicles</li>
+            <li>Engineering R&amp;D</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Creative interests</h3>
+          <ul>
+            <li>Brand &amp; visual identity</li>
+            <li>Logo design</li>
+            <li>Poster &amp; editorial design</li>
+            <li>Social media creatives</li>
+            <li>Marketing materials</li>
+            <li>Creative direction</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AEROSPACE ===== -->
+<section class="section section--aero" id="aerospace">
+  <header class="section-head reveal">
+    <p class="mono-label"><span class="sec-index">02</span> Aerospace Engineering</p>
+    <h2>Machines that leave<br><i>the atmosphere.</i></h2>
+    <p class="section-sub">Propulsion, mechanisms and simulation — presented the way engineering should be: problem, method, evidence.</p>
+  </header>
+
+  <!-- Featured project -->
+  <article class="feature-project reveal">
+    <div class="feature-visual">
+      <svg viewBox="0 0 640 460" fill="none" class="nozzle-schematic" role="img" aria-label="Educational schematic illustration of a variable area rocket nozzle mechanism">
+        <defs>
+          <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+            <path d="M32 0H0V32" stroke="rgba(255,255,255,.05)"/>
+          </pattern>
+        </defs>
+        <rect width="640" height="460" fill="url(#bpGrid)"/>
+        <g stroke="#c9c9c9" stroke-width="1.4">
+          <!-- chamber -->
+          <path d="M250 60 H390 V150 C390 185, 362 205, 340 222 L300 222 C278 205, 250 185, 250 150 Z"/>
+          <!-- throat -->
+          <path d="M300 222 L306 252 L334 252 L340 222"/>
+          <!-- divergent bell -->
+          <path d="M306 252 C296 310, 262 368, 214 408 M334 252 C344 310, 378 368, 426 408"/>
+          <path d="M214 408 C280 428, 360 428, 426 408" stroke-dasharray="4 5"/>
+          <!-- movable extension / actuation -->
+          <path d="M252 330 C232 366, 206 396, 176 420 M388 330 C408 366, 434 396, 464 420" stroke="#8a2438"/>
+          <path d="M176 420 C268 448, 372 448, 464 420" stroke="#8a2438" stroke-dasharray="4 5"/>
+          <!-- actuators -->
+          <path d="M250 120 L196 300 M390 120 L444 300" stroke-dasharray="3 4"/>
+          <rect x="184" y="296" width="24" height="14" transform="rotate(68 196 303)"/>
+          <rect x="432" y="296" width="24" height="14" transform="rotate(-68 444 303)"/>
+          <!-- centreline -->
+          <path d="M320 24 V440" stroke-dasharray="10 4 2 4" opacity=".45"/>
+          <!-- dimension lines -->
+          <path d="M250 44 H390 M250 36 v16 M390 36 v16" opacity=".6"/>
+          <path d="M300 237 H120 M340 237 H520" opacity=".35" stroke-dasharray="2 5"/>
+        </g>
+        <g fill="#a0a0a0" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="2">
+          <text x="272" y="34">CHAMBER</text>
+          <text x="44" y="232">THROAT</text>
+          <text x="486" y="232">ACTUATOR</text>
+          <text x="452" y="424">VARIABLE EXIT</text>
+          <text x="36" y="440">FIG.02 — EDUCATIONAL ILLUSTRATION</text>
+        </g>
+        <circle cx="320" cy="237" r="4" fill="#6E1020" stroke="#c9c9c9"/>
+      </svg>
+      <p class="visual-note">Schematic is an educational illustration, not source CAD.</p>
+    </div>
+
+    <div class="feature-copy">
+      <p class="mono-label"><span class="dot"></span> Featured project — In progress · Team project</p>
+      <h3>Design, Analysis and Prototype Development of a Variable Area Rocket Nozzle Actuation Mechanism for Reusable Launch Vehicles</h3>
+      <p><strong>The problem.</strong> A fixed-geometry nozzle is efficient at only one altitude. As a reusable launch vehicle climbs — and returns — ambient pressure changes dramatically, costing thrust and control margin.</p>
+      <p><strong>The objective.</strong> A servo-actuated mechanism that varies the nozzle exit area in flight, keeping expansion closer to optimal across the trajectory while surviving the thermal and structural loads of reuse.</p>
+      <dl class="spec-list">
+        <div><dt>Domain</dt><dd>Rocket propulsion · Mechanisms</dd></div>
+        <div><dt>Application</dt><dd>Reusable launch vehicles</dd></div>
+        <div><dt>Status</dt><dd>Design &amp; prototype development</dd></div>
+        <div><dt>Methods</dt><dd>CAD · Structural analysis · Simulation · Calculations</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <!-- Process grid -->
+  <div class="process-grid">
+    <article class="process-card reveal"><span>01</span><h3>Engineering Problem</h3><p>Fixed nozzles lose efficiency off-design. Variable geometry answers altitude compensation for reusable vehicles.</p></article>
+    <article class="process-card reveal"><span>02</span><h3>Design Objectives</h3><p>Controlled area-ratio change, compact actuation, repeatable motion and reusability across multiple flights.</p></article>
+    <article class="process-card reveal"><span>03</span><h3>CAD Development</h3><p>Parametric modelling of chamber, throat, bell and moving extension in CATIA V5 and 3DEXPERIENCE.</p></article>
+    <article class="process-card reveal"><span>04</span><h3>Mechanical Mechanism</h3><p>Servo-actuated linkage translating rotary input into precise, symmetric nozzle extension movement.</p></article>
+    <article class="process-card reveal"><span>05</span><h3>Structural Analysis</h3><p>ANSYS Mechanical checks on stress, deformation and safety margins under pressure and actuation loads.</p></article>
+    <article class="process-card reveal"><span>06</span><h3>Simulation</h3><p>ANSYS Fluent flow studies of expansion behaviour across area-ratio settings and altitudes.</p></article>
+    <article class="process-card reveal"><span>07</span><h3>Prototype Development</h3><p>Physical mechanism build to validate motion, tolerances and actuation response on the bench.</p></article>
+    <article class="process-card reveal"><span>08</span><h3>Engineering Calculations</h3><p>Isentropic flow relations, thrust and area-ratio sizing verified in MATLAB before hardware commitment.</p></article>
+  </div>
+
+  <!-- Nozzle explorer -->
+  <div class="explorer reveal">
+    <div class="explorer-head">
+      <div>
+        <p class="mono-label">Interactive — Educational</p>
+        <h3>Nozzle Component Explorer</h3>
+      </div>
+      <p>Select a station along the nozzle to see what the flow is doing there. Simplified educational model.</p>
+    </div>
+    <div class="explorer-body">
+      <div class="explorer-stage">
+        <svg viewBox="0 0 560 340" fill="none" class="explorer-svg" aria-hidden="true">
+          <g stroke="#c9c9c9" stroke-width="1.4">
+            <path d="M60 70 H210 C252 70, 272 118, 288 152 L272 152 C256 118, 236 96, 210 96 H60 Z" opacity=".0"/>
+            <path d="M60 66 H214 C254 66, 276 112, 292 148"/>
+            <path d="M60 274 H214 C254 274, 276 228, 292 192"/>
+            <path d="M292 148 L300 170 L292 192" />
+            <path d="M300 170 C360 128, 440 92, 516 66"/>
+            <path d="M300 170 C360 212, 440 248, 516 274"/>
+            <path d="M516 66 V274" stroke-dasharray="4 5"/>
+            <path d="M40 170 H540" stroke-dasharray="10 4 2 4" opacity=".4"/>
+            <path d="M84 130 C160 130, 230 146, 292 164 C370 150, 450 128, 510 108" stroke="#8a2438" stroke-dasharray="3 5"/>
+            <path d="M84 210 C160 210, 230 194, 292 176 C370 190, 450 212, 510 232" stroke="#8a2438" stroke-dasharray="3 5"/>
+          </g>
+          <g fill="#a0a0a0" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="2">
+            <text x="60" y="48">CHAMBER</text>
+            <text x="262" y="132">THROAT</text>
+            <text x="470" y="48">EXIT</text>
+          </g>
+        </svg>
+        <button class="hotspot is-active" data-station="chamber" style="--x:22%;--y:50%" aria-label="Combustion chamber station">1</button>
+        <button class="hotspot" data-station="throat" style="--x:53%;--y:50%" aria-label="Throat station">2</button>
+        <button class="hotspot" data-station="exit" style="--x:90%;--y:50%" aria-label="Exit plane station">3</button>
+      </div>
+      <div class="explorer-readout" aria-live="polite">
+        <p class="mono-label" id="stationIndex">Station 01 / 03</p>
+        <h4 id="stationTitle">Combustion Chamber</h4>
+        <p id="stationText">Propellant burns here at the highest pressure and temperature in the engine. Gas velocity is low; nearly all energy is thermal, waiting to be converted into kinetic energy.</p>
+        <dl class="station-data">
+          <div><dt>Mach regime</dt><dd id="stationMach">Subsonic · M ≪ 1</dd></div>
+          <div><dt>Pressure</dt><dd id="stationPressure">Maximum</dd></div>
+          <div><dt>Design focus</dt><dd id="stationFocus">Combustion stability, cooling</dd></div>
+        </dl>
+        <div class="station-tabs" role="tablist" aria-label="Nozzle stations">
+          <button role="tab" aria-selected="true" data-station="chamber">Chamber</button>
+          <button role="tab" aria-selected="false" data-station="throat">Throat</button>
+          <button role="tab" aria-selected="false" data-station="exit">Exit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Second project + tools -->
+  <div class="aero-lower">
+    <article class="project-card reveal">
+      <p class="mono-label">MARS Exploration · Internship study</p>
+      <h3>50 kN LOX / RP-1 Nozzle Performance Analysis</h3>
+      <p>Preliminary sea-level performance analysis of a 50 kN liquid rocket engine nozzle during my rocket design internship at MARS Exploration (Jun–Aug 2026) — sizing, expansion behaviour and performance estimation for a LOX/RP-1 propulsion system.</p>
+      <ul class="tag-list"><li>LOX / RP-1</li><li>50 kN class</li><li>Sea-level design point</li><li>Performance analysis</li></ul>
+    </article>
+    <div class="tools-panel reveal">
+      <p class="mono-label">Engineering toolchain</p>
+      <ul class="tool-grid">
+        <li>CATIA V5</li><li>3DEXPERIENCE</li><li>ANSYS Mechanical</li><li>ANSYS Fluent</li>
+        <li>MATLAB</li><li>AutoCAD</li><li>Fusion 360</li><li>Arduino IDE</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DESIGN ===== -->
+<section class="section section--design" id="design">
+  <header class="section-head reveal">
+    <p class="mono-label"><span class="sec-index">03</span> Graphic Design</p>
+    <h2>Identities with<br><i>gravity.</i></h2>
+    <p class="section-sub">Real work only — brand systems, logos, posters and campaigns. Minimalist, modern, premium; never template-looking.</p>
+  </header>
+
+  <div class="design-categories reveal" aria-label="Design categories">
+    <span><b>01</b> Brand Identity</span><span><b>02</b> Logo Design</span><span><b>03</b> Social Media Design</span>
+    <span><b>04</b> Poster Design</span><span><b>05</b> Print Design</span><span><b>06</b> Marketing Creatives</span>
+  </div>
+
+  <div class="filters reveal" role="group" aria-label="Filter design work">
+    <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All work</button>
+    <button class="filter-btn" data-filter="brand" aria-pressed="false">Brand Identity</button>
+    <button class="filter-btn" data-filter="logo" aria-pressed="false">Logo</button>
+    <button class="filter-btn" data-filter="social" aria-pressed="false">Social Media</button>
+    <button class="filter-btn" data-filter="poster" aria-pressed="false">Poster</button>
+    <button class="filter-btn" data-filter="print" aria-pressed="false">Print</button>
+    <button class="filter-btn" data-filter="marketing" aria-pressed="false">Marketing</button>
+  </div>
+
+  <div class="work-grid" id="workGrid">
+    <article class="work-card reveal" data-cat="brand logo" data-project="beancraft" tabindex="0" role="button" aria-label="Open BeanCraft brand identity project">
+      <div class="work-media"><img src="assets/beancraft-brand-board.webp" alt="BeanCraft brand identity board" loading="lazy" onerror="this.classList.add('img-missing')"><span class="work-fallback">BEANCRAFT</span></div>
+      <div class="work-meta"><div><h3>BeanCraft</h3><p>Brand Identity · Logo Design</p></div><span class="work-open" aria-hidden="true">↗</span></div>
+    </article>
+
+    <article class="work-card reveal" data-cat="brand logo marketing" data-project="gowan" tabindex="0" role="button" aria-label="Open Gowan Biotech branding project">
+      <div class="work-media work-media--light"><img src="assets/gowan-biotech-logo.png" alt="Gowan Biotech logo" loading="lazy" onerror="this.classList.add('img-missing')"><span class="work-fallback">GOWAN BIOTECH</span></div>
+      <div class="work-meta"><div><h3>Gowan Biotech</h3><p>Logo · Branding · Social Media</p></div><span class="work-open" aria-hidden="true">↗</span></div>
+    </article>
+
+    <article class="work-card reveal" data-cat="brand logo" data-project="avia" tabindex="0" role="button" aria-label="Open AVIA aerospace identity concept">
+      <div class="work-media work-media--type">
+        <span class="avia-mark">AVIA</span><span class="avia-sub">AEROSPACE IDENTITY — CONCEPT</span>
+        <svg viewBox="0 0 320 120" fill="none" aria-hidden="true"><path d="M10 96 C110 30, 220 22, 310 44" stroke="rgba(255,255,255,.35)" stroke-dasharray="3 5"/><circle cx="310" cy="44" r="3" fill="#c9c9c9"/></svg>
+      </div>
+      <div class="work-meta"><div><h3>AVIA <em class="concept-tag">Concept</em></h3><p>Aerospace Identity Concept</p></div><span class="work-open" aria-hidden="true">↗</span></div>
+    </article>
+
+    <article class="work-card reveal" data-cat="poster social marketing" data-project="nss" tabindex="0" role="button" aria-label="Open NSS event communication project">
+      <div class="work-media work-media--type work-media--burgundy">
+        <span class="nss-mark">NSS</span><span class="avia-sub">CELL · HITS — EVENT COMMUNICATION</span>
+        <span class="nss-list">POSTERS / BANNERS / INVITATIONS / CERTIFICATES</span>
+      </div>
+      <div class="work-meta"><div><h3>NSS Cell HITS</h3><p>Poster · Social Media · Marketing</p></div><span class="work-open" aria-hidden="true">↗</span></div>
+    </article>
+
+    <article class="work-card reveal" data-cat="print brand" data-project="cards" tabindex="0" role="button" aria-label="Open business and product cards project">
+      <div class="work-media work-media--cards" aria-hidden="true">
+        <span class="mini-card mini-card--back">HAVREN<sup>®</sup></span>
+        <span class="mini-card mini-card--front">KATREDDI HARISH<small>AEROSPACE × DESIGN</small></span>
+      </div>
+      <div class="work-meta"><div><h3>Business &amp; Product Cards</h3><p>Print Design · Brand Collateral</p></div><span class="work-open" aria-hidden="true">↗</span></div>
+    </article>
+
+    <article class="work-card reveal" data-cat="poster social" data-project="exploration" tabindex="0" role="button" aria-label="Open Design Exploration 001">
+      <div class="work-media"><img src="assets/design-exploration-001.webp" alt="Design Exploration 001 artwork" loading="lazy" onerror="this.classList.add('img-missing')"><span class="work-fallback">EXPLORATION — 001</span></div>
+      <div class="work-meta"><div><h3>Design Exploration 001</h3><p>Poster · Social Media Creative</p></div><span class="work-open" aria-hidden="true">↗</span></div>
+    </article>
+  </div>
+  <p class="work-empty" id="workEmpty" hidden>No projects in this category yet.</p>
+
+  <div class="tools-panel tools-panel--design reveal">
+    <p class="mono-label">Design toolchain</p>
+    <ul class="tool-grid">
+      <li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>CorelDRAW</li><li>Canva</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="section" id="experience">
+  <header class="section-head reveal">
+    <p class="mono-label"><span class="sec-index">04</span> Experience</p>
+    <h2>A trajectory,<br><i>documented.</i></h2>
+  </header>
+
+  <ol class="timeline">
+    <li class="timeline-item reveal">
+      <p class="timeline-date">Dec 2026 — Present</p>
+      <div class="timeline-body">
+        <h3>Research Intern</h3>
+        <p class="timeline-org">R4 Aerospace &amp; Defence Pvt. Ltd. · Remote</p>
+        <p>Research internship in aerospace and defence engineering, contributing to project-based technical work remotely alongside my degree.</p>
+        <ul class="tag-list"><li>Aerospace research</li><li>Remote</li></ul>
+      </div>
+    </li>
+    <li class="timeline-item reveal">
+      <p class="timeline-date">Jun — Aug 2026</p>
+      <div class="timeline-body">
+        <h3>Rocket Design Intern</h3>
+        <p class="timeline-org">MARS Exploration Pvt. Ltd.</p>
+        <p>Rocket design internship including preliminary performance analysis of a 50 kN sea-level LOX/RP-1 liquid rocket engine nozzle.</p>
+        <ul class="tag-list"><li>Propulsion</li><li>Nozzle analysis</li><li>LOX / RP-1</li></ul>
+      </div>
+    </li>
+    <li class="timeline-item reveal">
+      <p class="timeline-date">Jun 2025</p>
+      <div class="timeline-body">
+        <h3>Web Designing Intern</h3>
+        <p class="timeline-org">Gowan Biotech</p>
+        <p>Supported branding, logo design, visual assets and social-media content for the company's digital presence.</p>
+        <ul class="tag-list"><li>Branding</li><li>Logo design</li><li>Social media</li></ul>
+      </div>
+    </li>
+    <li class="timeline-item reveal">
+      <p class="timeline-date">HITS · Ongoing</p>
+      <div class="timeline-body">
+        <h3>Designing Team Head</h3>
+        <p class="timeline-org">NSS Cell, Hindustan Institute of Technology and Science</p>
+        <p>Leading design for the college NSS cell — event posters, banners, invitations, certificates and campaign communication.</p>
+        <ul class="tag-list"><li>Design leadership</li><li>Event communication</li><li>Print</li></ul>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section" id="skills">
+  <header class="section-head reveal">
+    <p class="mono-label"><span class="sec-index">05</span> Skills</p>
+    <h2>Two toolkits.<br><i>One standard.</i></h2>
+  </header>
+
+  <div class="skills-grid">
+    <div class="skills-col reveal">
+      <p class="mono-label">Domain 01</p>
+      <h3>Aerospace Engineering</h3>
+      <ul class="skill-rows">
+        <li><span>CAD Modelling</span><i>CATIA · Fusion 360</i></li>
+        <li><span>Mechanical Design</span><i>Mechanisms · Structures</i></li>
+        <li><span>Structural Analysis</span><i>ANSYS Mechanical</i></li>
+        <li><span>CFD</span><i>ANSYS Fluent</i></li>
+        <li><span>Engineering Simulation</span><i>MATLAB · 3DEXPERIENCE</i></li>
+        <li><span>Aerospace Research</span><i>Propulsion · RLV</i></li>
+      </ul>
+      <ul class="tag-list tag-list--software">
+        <li>CATIA V5</li><li>3DEXPERIENCE</li><li>ANSYS Mechanical</li><li>ANSYS Fluent</li>
+        <li>MATLAB</li><li>AutoCAD</li><li>Fusion 360</li><li>Arduino IDE</li>
+      </ul>
+    </div>
+    <div class="skills-col skills-col--design reveal">
+      <p class="mono-label">Domain 02</p>
+      <h3>Creative Design</h3>
+      <ul class="skill-rows">
+        <li><span>Graphic Design</span><i>Posters · Social media</i></li>
+        <li><span>Branding</span><i>Identity systems</i></li>
+        <li><span>Logo Design</span><i>Marks · Wordmarks</i></li>
+        <li><span>Typography</span><i>Hierarchy · Layout</i></li>
+        <li><span>Visual Communication</span><i>Marketing creatives</i></li>
+        <li><span>Creative Direction</span><i>Concept to delivery</i></li>
+      </ul>
+      <ul class="tag-list tag-list--software">
+        <li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>CorelDRAW</li><li>Canva</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESUME ===== -->
+<section class="section section--resume" id="resume">
+  <header class="section-head reveal">
+    <p class="mono-label"><span class="sec-index">06</span> Resume &amp; Achievements</p>
+    <h2>The record,<br><i>on one page.</i></h2>
+  </header>
+
+  <div class="resume-grid">
+    <div class="resume-card reveal">
+      <p class="mono-label">Curriculum Vitae</p>
+      <h3>Katreddi Harish</h3>
+      <p>Aerospace Engineering Student · Graphic Designer<br>Hindustan Institute of Technology and Science, Chennai</p>
+      <a class="btn btn--primary" href="assets/Harish-Katreddi-Resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+      <p class="resume-note">PDF · Updated resume</p>
+    </div>
+
+    <div class="resume-details">
+      <div class="resume-block reveal">
+        <h3>Education</h3>
+        <p><strong>B.Tech, Aerospace Engineering</strong><br>Hindustan Institute of Technology and Science, Chennai<br><span>Expected graduation 2028</span></p>
+      </div>
+      <div class="resume-block reveal">
+        <h3>Experience</h3>
+        <ul>
+          <li>Research Intern — R4 Aerospace &amp; Defence (Dec 2026–present)</li>
+          <li>Rocket Design Intern — MARS Exploration (Jun–Aug 2026)</li>
+          <li>Web Designing Intern — Gowan Biotech (Jun 2025)</li>
+          <li>Designing Team Head — NSS Cell HITS</li>
+        </ul>
+      </div>
+      <div class="resume-block reveal">
+        <h3>Projects</h3>
+        <ul>
+          <li>Variable area rocket nozzle actuation mechanism for reusable launch vehicles</li>
+          <li>50 kN LOX/RP-1 nozzle performance analysis</li>
+          <li>BeanCraft, Gowan Biotech &amp; AVIA identity work</li>
+        </ul>
+      </div>
+      <div class="resume-block reveal">
+        <h3>Achievements</h3>
+        <ul>
+          <li>NASA Open Science 101</li>
+          <li>FEMMAS 2026</li>
+        </ul>
+      </div>
+      <div class="resume-block reveal">
+        <h3>Technical Skills</h3>
+        <p>CATIA V5 · 3DEXPERIENCE · ANSYS Mechanical &amp; Fluent · MATLAB · AutoCAD · Fusion 360 · Arduino IDE</p>
+      </div>
+      <div class="resume-block reveal">
+        <h3>Design Skills</h3>
+        <p>Adobe Illustrator · Adobe Photoshop · CorelDRAW · Canva · Brand Identity · Typography</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section section--contact" id="contact">
+  <header class="section-head reveal">
+    <p class="mono-label"><span class="sec-index">07</span> Contact</p>
+    <h2>Let’s build something<br><i>worth launching.</i></h2>
+    <p class="section-sub">Recruiters, aerospace teams, design agencies and freelance clients — enquiries for engineering roles and design collaborations are welcome.</p>
+  </header>
+
+  <div class="contact-grid">
+    <div class="contact-links reveal">
+      <a class="contact-row" href="mailto:katreddiharish@gmail.com">
+        <span class="mono-label">Email</span><strong>katreddiharish@gmail.com</strong><span aria-hidden="true">↗</span>
+      </a>
+      <a class="contact-row" href="https://www.linkedin.com/in/harish-katreddi-729901394" target="_blank" rel="noopener noreferrer">
+        <span class="mono-label">LinkedIn</span><strong>harish-katreddi-729901394</strong><span aria-hidden="true">↗</span>
+      </a>
+      <a class="contact-row" href="https://www.instagram.com/Harishk_10" target="_blank" rel="noopener noreferrer">
+        <span class="mono-label">Instagram</span><strong>@Harishk_10</strong><span aria-hidden="true">↗</span>
+      </a>
+      <a class="contact-row" href="https://github.com/Harish-001" target="_blank" rel="noopener noreferrer">
+        <span class="mono-label">GitHub</span><strong>Harish-001</strong><span aria-hidden="true">↗</span>
+      </a>
+      <p class="contact-note">Available for freelance design collaborations — brand identity, logos, posters and social media systems — and for aerospace engineering opportunities.</p>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <p class="mono-label">Send an enquiry</p>
+      <label for="cfName">Your name</label>
+      <input id="cfName" name="name" type="text" autocomplete="name" required placeholder="Full name">
+      <label for="cfEmail">Your email</label>
+      <input id="cfEmail" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+      <label for="cfType">Enquiry type</label>
+      <select id="cfType" name="type">
+        <option>Freelance design project</option>
+        <option>Aerospace opportunity</option>
+        <option>Collaboration</option>
+        <option>Other</option>
+      </select>
+      <label for="cfMsg">Message</label>
+      <textarea id="cfMsg" name="message" rows="5" required placeholder="Tell me about your project or opportunity…"></textarea>
+      <button class="btn btn--primary" type="submit">Compose email <span aria-hidden="true">→</span></button>
+      <p class="form-note">This form opens your email app with the message pre-filled — nothing is sent until you press send there.</p>
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <p class="footer-mark">HAVREN<sup>®</sup></p>
+    <p class="footer-tag">ENGINEERING THE FUTURE. DESIGNING THE <i>vision.</i></p>
+    <a class="footer-top-link" href="#home">Back to top ↑</a>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year">2026</span> Katreddi Harish. All rights reserved.</p>
+    <p class="mono-label">Aerospace × Design — Chennai, India</p>
+  </div>
+</footer>
+
+<!-- ===== PROJECT MODAL ===== -->
+<div class="modal" id="projectModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close project details">✕</button>
+    <div class="modal-media" id="modalMedia"></div>
+    <div class="modal-body">
+      <p class="mono-label" id="modalCat"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <ul class="tag-list" id="modalTags"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
 </body>
 </html>
