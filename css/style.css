@@ -670,3 +670,17 @@ body.modal-open{overflow:hidden}
 .thrust-ring::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(160,32,52,.75);border-radius:50%}
 @keyframes thrustRing{0%{transform:scale(.4);opacity:1}100%{transform:scale(4.6);opacity:0}}
 @media (prefers-reduced-motion:reduce){.thrust-canvas,.thrust-ring{display:none}}
+
+/* ---------- Highlighted work cards: BeanCraft + Gowan ---------- */
+.work-fallback{display:none}
+.work-media img.img-missing+.work-fallback{display:grid}
+.work-badge{position:absolute;top:14px;left:14px;z-index:3;font-family:var(--font-mono);font-size:9px;letter-spacing:.26em;text-transform:uppercase;padding:7px 11px;background:var(--burgundy);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.work-badge--dark{background:#101510}
+.work-media--bean,.work-media--gowan{isolation:isolate}
+.work-media--bean::before,.work-media--gowan::before{content:"";position:absolute;inset:12px;border:1px solid rgba(110,16,32,.35);z-index:2;pointer-events:none}
+.work-media--bean{background:radial-gradient(ellipse 85% 75% at 50% 38%,#fff8ec,#f1e3cb 62%,#e2cda6)}
+.work-media--bean img{object-fit:contain;padding:26px 26px 18px;filter:drop-shadow(0 18px 28px rgba(74,44,18,.35))}
+.work-media--gowan{background:radial-gradient(ellipse 85% 75% at 50% 38%,#ffffff,#eef3ea 62%,#d9e4d2)}
+.work-media--gowan::before{border-color:rgba(62,110,52,.35)}
+.work-media--gowan img{object-fit:contain;padding:38px 30px;filter:drop-shadow(0 16px 24px rgba(35,70,35,.28))}
+.work-card:hover .work-media--bean img,.work-card:hover .work-media--gowan img{transform:scale(1.04)}
