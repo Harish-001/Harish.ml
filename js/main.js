@@ -437,4 +437,103 @@
   /* ---------- Footer year ---------- */
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* ---------- Click thrust: exhaust plume bursts from behind every click ---------- */
+  (function () {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var canvas = document.createElement("canvas");
+    canvas.className = "thrust-canvas";
+    canvas.setAttribute("aria-hidden", "true");
+    document.body.appendChild(canvas);
+    var ctx = canvas.getContext("2d");
+    var particles = [];
+    var raf = null;
+    var lastX = null, lastY = null, velX = 0, velY = 1;
+
+    function resize() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = window.innerWidth * dpr;
+      canvas.height = window.innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    document.addEventListener("pointermove", function (e) {
+      if (lastX !== null) {
+        velX = e.clientX - lastX;
+        velY = e.clientY - lastY;
+      }
+      lastX = e.clientX; lastY = e.clientY;
+    }, { passive: true });
+
+    function spawn(x, y) {
+      /* Exhaust fires backward: opposite to cursor travel, default downward */
+      var speed = Math.hypot(velX, velY);
+      var bx = speed > 2 ? -velX / speed : 0;
+      var by = speed > 2 ? -velY / speed : 1;
+      var baseAngle = Math.atan2(by, bx);
+      var count = 46;
+      for (var i = 0; i < count; i++) {
+        var spread = (Math.random() - 0.5) * 0.85;
+        var angle = baseAngle + spread;
+        var power = 2.2 + Math.random() * 6.5 * (1 - Math.abs(spread));
+        var life = 34 + Math.random() * 30;
+        var kind = Math.random();
+        particles.push({
+          x: x, y: y,
+          vx: Math.cos(angle) * power,
+          vy: Math.sin(angle) * power,
+          life: life, maxLife: life,
+          size: kind < 0.22 ? 3.2 + Math.random() * 3.4 : 1 + Math.random() * 2.2,
+          /* white-hot core -> silver smoke -> burgundy embers */
+          color: kind < 0.3 ? "255,244,230" : kind < 0.62 ? "205,205,212" : kind < 0.85 ? "160,32,52" : "110,16,32",
+          drag: 0.92 + Math.random() * 0.04,
+          grow: kind >= 0.3 && kind < 0.62 ? 0.09 : 0.015
+        });
+      }
+      /* Core flash */
+      particles.push({ x: x, y: y, vx: bx * 1.4, vy: by * 1.4, life: 12, maxLife: 12,
+        size: 13, color: "255,250,240", drag: 0.9, grow: 0.55 });
+      /* Shockwave ring */
+      var ring = document.createElement("span");
+      ring.className = "thrust-ring";
+      ring.style.left = x + "px";
+      ring.style.top = y + "px";
+      document.body.appendChild(ring);
+      setTimeout(function () { ring.remove(); }, 600);
+      if (!raf) raf = requestAnimationFrame(tick);
+    }
+
+    function tick() {
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+      ctx.globalCompositeOperation = "lighter";
+      particles = particles.filter(function (p) { return p.life > 0; });
+      for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        p.life--;
+        p.x += p.vx; p.y += p.vy;
+        p.vx *= p.drag; p.vy *= p.drag;
+        p.vy += 0.035; /* exhaust settles downward */
+        p.size += p.grow;
+        var alpha = Math.max(p.life / p.maxLife, 0);
+        var grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.size);
+        grad.addColorStop(0, "rgba(" + p.color + "," + (alpha * 0.95) + ")");
+        grad.addColorStop(0.55, "rgba(" + p.color + "," + (alpha * 0.38) + ")");
+        grad.addColorStop(1, "rgba(" + p.color + ",0)");
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalCompositeOperation = "source-over";
+      raf = particles.length ? requestAnimationFrame(tick) : null;
+      if (!raf) ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    }
+
+    document.addEventListener("pointerdown", function (e) {
+      spawn(e.clientX, e.clientY);
+    }, { passive: true });
+  })();
+
 })();
