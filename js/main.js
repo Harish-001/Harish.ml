@@ -279,7 +279,7 @@
       cat: "02 Logo Design · Branding · Social Media",
       desc: "Logo and branding support created during my web designing internship at Gowan Biotech (Jun 2025) — visual assets and social-media content for the company's digital presence.",
       tags: ["Logo Design", "Branding", "Social Media", "Internship"],
-      img: "assets/gowan-biotech-logo.png",
+      img: "assets/gowan-logo-4x3.svg",
       alt: "Gowan Biotech logo",
       fallback: "GOWAN BIOTECH",
       light: true
