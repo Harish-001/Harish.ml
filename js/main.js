@@ -1,5 +1,5 @@
 /* ============================================================
-   KATREDDI HARISH — HAVREN® portfolio interactions
+   KATREDDI HARISH — HAVREN portfolio interactions
    Vanilla JS · no libraries · respects prefers-reduced-motion
    ============================================================ */
 (function () {
@@ -239,7 +239,16 @@
   /* ---------- Design filter ---------- */
   var filterBtns = document.querySelectorAll(".filter-btn");
   var workCards = document.querySelectorAll(".work-card");
-  var workEmpty = document.getElementById("workEmpty");
+  /* Hide any filter tab that has no projects, so visitors never hit an empty state. */
+  filterBtns.forEach(function (btn) {
+    var f = btn.getAttribute("data-filter");
+    if (f === "all") return;
+    var count = 0;
+    workCards.forEach(function (card) {
+      if ((card.getAttribute("data-cat") || "").split(/\s+/).indexOf(f) !== -1) count++;
+    });
+    if (count === 0) btn.hidden = true;
+  });
 
   filterBtns.forEach(function (btn) {
     btn.addEventListener("click", function () {
@@ -259,7 +268,6 @@
           card.classList.add("is-visible");
         }
       });
-      if (workEmpty) workEmpty.hidden = visible !== 0;
     });
   });
 
