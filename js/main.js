@@ -273,16 +273,6 @@
 
   /* ---------- Project modal ---------- */
   var projects = {
-    getmyserv: {
-      title: "GetMyServ — Compare Quotes",
-      cat: "03 Social Media Design · 04 Poster Design · Case Study",
-      desc: "Social media campaign for GetMyServ, a UAE B2B corporate services marketplace. The poster and matching story make the post–compare–choose model instantly readable: three sample provider cards with price, timeline and a Best Value highlight, trust cues for verified partners and UAE compliance, and a premium Dubai skyline in the brand's deep-green palette. Researched the brand first, built the hierarchy headline-first, designed and refined in Adobe Illustrator with Montserrat and Inter, then adapted one design system across poster (1080 × 1350) and story (1080 × 1920) formats with editable source files.",
-      tags: ["Adobe Illustrator", "Instagram Poster", "Story Design", "B2B Marketing", "Montserrat · Inter"],
-      img: "assets/getmyserv-poster.svg",
-      alt: "GetMyServ Compare quotes Instagram poster",
-      fallback: "GETMYSERV",
-      contain: true
-    },
     beancraft: {
       title: "BeanCraft",
       cat: "01 Brand Identity · 02 Logo Design",
