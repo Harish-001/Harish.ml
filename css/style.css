@@ -153,8 +153,8 @@ sup{font-size:.55em;vertical-align:super}
 
 /* ---------- Hero ---------- */
 .hero{
-  position:relative;min-height:100svh;
-  padding:clamp(120px,16vh,170px) var(--pad) 44px;
+  position:relative;
+  padding:clamp(104px,13vh,150px) var(--pad) 36px;
   display:flex;flex-direction:column;overflow:hidden;
 }
 .hero-grid-bg{
@@ -638,7 +638,13 @@ body.modal-open{overflow:hidden}
 @media (max-width:640px){
   html{scroll-padding-top:80px}
   .section{padding:76px var(--pad)}
-  .hero{padding-top:118px}
+  .hero{padding:104px var(--pad) 28px}
+  .hero-name{margin-top:20px}
+  .hero-tagline{margin-top:24px;gap:18px}
+  .gateways{margin-top:32px}
+  .gateway{gap:18px;padding:24px}
+  .gateway-art{min-height:120px}
+  .hero-scroll{margin-top:24px}
   .hero-serif{display:block;margin:.35em 0 0}
   .work-grid,.process-grid,.resume-details,.about-interests{grid-template-columns:1fr}
   .about-facts{grid-template-columns:1fr}
