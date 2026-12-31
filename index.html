@@ -115,15 +115,25 @@
   <!-- Gateways -->
   <div class="gateways">
     <a class="gateway gateway--aero reveal" href="#aerospace" aria-label="Enter Aerospace Engineering section">
-      <div class="gateway-art gateway-art--type" aria-hidden="true">
-        <span class="type-aa">01</span>
-        <span class="type-word type-word--1">AERO</span>
-        <span class="type-word type-word--2"><i>propulsion</i></span>
-        <span class="type-word type-word--3">CAD — CAE — CFD</span>
-        <span class="type-rule"></span>
-        <span class="type-swatch type-swatch--1"></span>
-        <span class="type-swatch type-swatch--2"></span>
-        <span class="type-swatch type-swatch--3"></span>
+      <div class="gateway-art" aria-hidden="true">
+        <svg viewBox="0 0 520 300" fill="none" class="gateway-svg">
+          <!-- rocket / nozzle wireframe -->
+          <g stroke="currentColor" stroke-width="1">
+            <path d="M260 18 C 292 62, 306 108, 306 158 L306 196 L214 196 L214 158 C214 108, 228 62, 260 18 Z"/>
+            <path d="M214 158 L168 232 L214 214 M306 158 L352 232 L306 214"/>
+            <path d="M232 196 L244 238 L276 238 L288 196"/>
+            <path d="M244 238 C250 258, 270 258, 276 238"/>
+            <circle cx="260" cy="112" r="17"/>
+            <circle cx="260" cy="112" r="26" stroke-dasharray="3 5"/>
+            <path d="M120 60 H196 M120 60 v14 M324 60 H400 M400 60 v14" stroke-dasharray="4 4"/>
+            <path d="M260 18 V286" stroke-dasharray="2 7" opacity=".5"/>
+            <path d="M96 262 H424" stroke-dasharray="2 7" opacity=".5"/>
+          </g>
+          <g fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2">
+            <text x="104" y="50">FIG.01 — VEHICLE</text>
+            <text x="330" y="262">NOZZLE ↑</text>
+          </g>
+        </svg>
       </div>
       <div class="gateway-body">
         <p class="mono-label">Gateway 01</p>
