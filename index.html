@@ -112,28 +112,36 @@
     <p class="hero-intro">Two disciplines, one standard of precision. I design mechanisms for reusable launch vehicles — and the visual identities that make ideas impossible to ignore.</p>
   </div>
 
+  <!-- 3D character: replaces the old nozzle wireframe scene -->
+  <div class="hero-character reveal" id="heroCharacter">
+    <div class="hero-character-copy">
+      <p class="mono-label"><span class="dot"></span> Meet Harish — in 3D</p>
+      <h2>Aerospace engineer.<br><i>Creative designer.</i></h2>
+      <p>One character, one identity — the same Harish across engineering and design. He idles, breathes, and waves hello.</p>
+      <div class="hero-character-actions">
+        <button class="btn btn--primary" id="characterWave" type="button" disabled>Wave hello</button>
+        <a class="btn" href="#contact">Let's connect</a>
+      </div>
+      <p class="hero-character-status" id="characterStatus" role="status" aria-live="polite">Loading 3D character…</p>
+    </div>
+    <div class="hero-character-stage" id="characterStage" aria-label="Animated 3D character of Katreddi Harish">
+      <canvas id="characterCanvas"></canvas>
+      <div class="hero-character-fallback" id="characterFallback" aria-hidden="true"><span>KH</span></div>
+    </div>
+  </div>
+
   <!-- Gateways -->
   <div class="gateways">
     <a class="gateway gateway--aero reveal" href="#aerospace" aria-label="Enter Aerospace Engineering section">
-      <div class="gateway-art" aria-hidden="true">
-        <svg viewBox="0 0 520 300" fill="none" class="gateway-svg">
-          <!-- rocket / nozzle wireframe -->
-          <g stroke="currentColor" stroke-width="1">
-            <path d="M260 18 C 292 62, 306 108, 306 158 L306 196 L214 196 L214 158 C214 108, 228 62, 260 18 Z"/>
-            <path d="M214 158 L168 232 L214 214 M306 158 L352 232 L306 214"/>
-            <path d="M232 196 L244 238 L276 238 L288 196"/>
-            <path d="M244 238 C250 258, 270 258, 276 238"/>
-            <circle cx="260" cy="112" r="17"/>
-            <circle cx="260" cy="112" r="26" stroke-dasharray="3 5"/>
-            <path d="M120 60 H196 M120 60 v14 M324 60 H400 M400 60 v14" stroke-dasharray="4 4"/>
-            <path d="M260 18 V286" stroke-dasharray="2 7" opacity=".5"/>
-            <path d="M96 262 H424" stroke-dasharray="2 7" opacity=".5"/>
-          </g>
-          <g fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2">
-            <text x="104" y="50">FIG.01 — VEHICLE</text>
-            <text x="330" y="262">NOZZLE ↑</text>
-          </g>
-        </svg>
+      <div class="gateway-art gateway-art--type" aria-hidden="true">
+        <span class="type-aa">01</span>
+        <span class="type-word type-word--1">AERO</span>
+        <span class="type-word type-word--2"><i>propulsion</i></span>
+        <span class="type-word type-word--3">CAD — CAE — CFD</span>
+        <span class="type-rule"></span>
+        <span class="type-swatch type-swatch--1"></span>
+        <span class="type-swatch type-swatch--2"></span>
+        <span class="type-swatch type-swatch--3"></span>
       </div>
       <div class="gateway-body">
         <p class="mono-label">Gateway 01</p>
@@ -681,5 +689,9 @@
 </div>
 
 <script src="js/main.js"></script>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<script type="module" src="js/character.js"></script>
 </body>
 </html>
